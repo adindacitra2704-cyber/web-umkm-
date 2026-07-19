@@ -1,0 +1,6 @@
+{
+  "name": "Rumah Cemilan Kini",
+  "description": "Premium snack delivery service featuring local Indonesian delicacies like Satay Taichan, Nasi Goreng, and Ketan Susu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

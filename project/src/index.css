@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Pastel Amber / Peach / Apricot (Primary Theme for Rumah Cemilan) */
+  --color-amber-50: #FFF9F6;
+  --color-amber-100: #FFEBE3;
+  --color-amber-200: #FFD1C1;
+  --color-amber-300: #FFBCA3;
+  --color-amber-400: #FFA585;
+  --color-amber-500: #F28E6B;
+  --color-amber-600: #DC7451;
+  --color-amber-700: #C35B3A;
+  --color-amber-800: #9C4124;
+  --color-amber-900: #612411;
+
+  /* Pastel Rose / Pink / Strawberry */
+  --color-rose-50: #FFF2F4;
+  --color-rose-100: #FFE3E7;
+  --color-rose-200: #FFCAD2;
+  --color-rose-300: #FFA3B1;
+  --color-rose-400: #F27A8F;
+  --color-rose-500: #E55B75;
+  --color-rose-600: #CB415D;
+  --color-rose-700: #A12D44;
+  --color-rose-800: #7A1B2E;
+  --color-rose-900: #4D0E1A;
+
+  /* Pastel Emerald / Mint / Pandan Success */
+  --color-emerald-50: #F0FAF5;
+  --color-emerald-100: #E0F4EA;
+  --color-emerald-200: #C1EAD5;
+  --color-emerald-300: #9EDCB9;
+  --color-emerald-400: #77CB9C;
+  --color-emerald-500: #55B581;
+  --color-emerald-600: #3E9967;
+  --color-emerald-700: #2E7D51;
+  --color-emerald-800: #1F5E3B;
+  --color-emerald-900: #123C24;
+
+  /* Pastel Cyan / Soft Ice Blue / Beverage category */
+  --color-cyan-50: #F0F9FF;
+  --color-cyan-100: #E0F2FE;
+  --color-cyan-200: #BAE6FD;
+  --color-cyan-300: #7DD3FC;
+  --color-cyan-400: #38BDF8;
+  --color-cyan-500: #5EBDE5;
+  --color-cyan-600: #3C9EB6;
+  --color-cyan-700: #287C8F;
+  --color-cyan-800: #1D5D6B;
+  --color-cyan-900: #123C45;
+
+  /* Pastel Gray / Warm Alabaster Neutral */
+  --color-gray-50: #FCFAF7;
+  --color-gray-100: #F5F2EC;
+  --color-gray-200: #EDE9E1;
+  --color-gray-300: #DFDBD1;
+  --color-gray-400: #BDB9AF;
+  --color-gray-500: #969288;
+  --color-gray-600: #737067;
+  --color-gray-700: #54524B;
+  --color-gray-800: #383632;
+  --color-gray-900: #1F1E1C;
+}
+
